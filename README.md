@@ -1,10 +1,3 @@
-Below is a **complete, production‑quality `README.md`** for your GitHub repository.  
-It is formatted professionally, includes all steps, instructions, diagrams, commands, explanations, and is ready to publish exactly as-is.
-
-No tools were needed for this response.
-
-***
-
 # 🛡️ **Enterprise Network Security Monitoring Lab**
 
 ### *Mininet + Prometheus + Grafana — Full Implementation Guide*
